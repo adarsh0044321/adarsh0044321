@@ -65,13 +65,6 @@ Focused on building strong programming fundamentals and real-world backend archi
 
 > 🔗 **Explore Repository & Releases:** [github.com/adarsh0044321/HostelDesk](https://github.com/adarsh0044321/HostelDesk)
 
----
-
-### 🤝 What I Bring to a Technical Club
-
-- **Quick Learner:** Always curious to dive into documentation, debug problems, and pick up new frameworks as required.
-- **Consistent & Dedicated:** Focused on writing readable code, maintaining clean Git commits, and showing up consistently.
-- **Team-Oriented:** Eager to collaborate on club initiatives, help organize hackathons and workshops, and represent the college in coding competitions.
 
 ---
 
