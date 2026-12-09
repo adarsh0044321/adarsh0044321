@@ -2,7 +2,7 @@
 
 # Hi there, I'm Adarsh Kumar Singh 👋
 ### B.Tech CSE (1st Year) @ ITER, SOA University
-**Tech Enthusiast | Java & Problem Solving | Aspiring Software Developer**
+**Tech Enthusiast | Java & Problem Solving | Aspiring Software Developer**.
 
 <br/>
 
