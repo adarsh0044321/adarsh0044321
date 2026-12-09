@@ -75,3 +75,5 @@ I'd love to connect with fellow students, club members, and developers:
 - 💼 **LinkedIn:** [Adarsh Kumar Singh](https://www.linkedin.com/in/adarsh-kumar-singh-166b76317/)
 - 🌐 **Portfolio:** [adarshsingh.is-a.dev](https://adarshsingh.is-a.dev/)
 - 📧 **Direct Email:** [adarshkumarsingh004@gmail.com](mailto:adarshkumarsingh004@gmail.com)
+
+---
