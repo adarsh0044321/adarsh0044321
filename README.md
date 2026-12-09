@@ -68,7 +68,7 @@ Focused on building strong programming fundamentals and real-world backend archi
 
 ---
 
-### 📬 Connect With Me
+### 📬 Connect With Me!
 
 I'd love to connect with fellow students, club members, and developers:
 
